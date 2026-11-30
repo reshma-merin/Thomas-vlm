@@ -134,7 +134,7 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 pip install -U transformers peft pillow anthropic huggingface_hub
 
 # 2. THOMAS weights and code from Hugging Face
-python -c "from huggingface_hub import snapshot_download; snapshot_download('reshma-merin-thomas/Thermal-Object-Monitoring-And-Analysis-System', local_dir='thomas_model')"
+python -c "from huggingface_hub import snapshot_download; snapshot_download('reshma-merin-thomas/Transformer-for-Harmonized-Observation-via-Masked-Autoencoding-on-Sentinel-imagery', local_dir='thomas_model')"
 
 # 3. Build the dataset from your own folder of 512x512 RGB tiles
 python make_sample.py --images_dir path/to/tiles --n 4000 --max_per_group 5 --out sample.jsonl
